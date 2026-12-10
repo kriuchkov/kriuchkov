@@ -1,20 +1,20 @@
 {
   "stars": 541,
-  "commits": 202,
-  "pullRequests": 105,
+  "commits": 204,
+  "pullRequests": 106,
   "contributedTo": 3,
   "languages": [
     {
       "name": "Go",
-      "percent": 65.1
+      "percent": 65.7
     },
     {
       "name": "Lua",
-      "percent": 19.3
+      "percent": 18.9
     },
     {
       "name": "TypeScript",
-      "percent": 9.3
+      "percent": 9.1
     },
     {
       "name": "C",
@@ -22,7 +22,7 @@
     },
     {
       "name": "Python",
-      "percent": 2.4
+      "percent": 2.3
     },
     {
       "name": "Vue",
